@@ -1,0 +1,334 @@
+.navbar { 
+   display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  border-radius:4px;
+   padding: 5px; 
+   background-color:#F29BB9;
+  position: fixed;
+  top: 0;
+  left: 0; 
+  width: 100%; 
+  height: 60px;
+  z-index: 1000;
+  border-bottom: 3px solid #000;
+} 
+
+section{
+  min-height: 100vh;
+  scroll-margin-top:50px;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+.nav-links li { 
+  display: inline;
+   margin-right: 15px;
+   margin-left: 20px;
+   list-style: none;
+}
+.nav-links a {
+   display: inline-block; 
+   text-decoration: none; 
+   color: black; 
+   font-weight: bold;
+    padding: 8px 20px;
+     border: 3px solid #E4568B;
+      border-radius: 8px; 
+      transition: background-color 0.3s,color 0.3s, border-color 0.3s; 
+       margin-right: 15px;
+      color: black;
+     font-weight: bold;
+}
+.navbar-right a { 
+  background-color: #E4568B; 
+  color: rgb(2, 0, 1); 
+  font-weight:bold; 
+  padding: 10px 20px;
+  position: relative;
+  top: 7px;
+    margin-right: 60px;
+     border-radius: 10px;
+     text-decoration: none;
+     border:2px dashed #000;
+ }
+
+ ul{
+  list-style-type: none;
+ }
+.navbar a:active { 
+  background-color: rgb(255, 128, 145);
+   color: rgb(106, 69, 207);
+}
+
+.home-button{
+   border: 5px dashed #E4568B;           
+   border-radius: 8px; 
+   padding: 250px; 
+   width: 890px;
+   border-radius: 40px;
+   position: relative;
+   top: 50px;
+   left: 60px;
+}
+
+.home-img{
+  position: absolute;
+  top: 100px;
+  left:900px;
+  height: 350px;
+}
+.greetings{
+  position:absolute;
+  top: 200px;
+  left:180px;
+
+}
+
+.sec{
+  position:relative;
+  top: 50px;
+   left:-70px;
+}
+
+ body{
+    background-color: bisque;
+    padding-top: 60px;
+    width: 100%;  
+    background-image: url("../images/bg.jpg");
+    background-size: cover; 
+     background-repeat: no-repeat;
+     background-attachment: scroll; 
+     margin: 0;
+     min-height: 100vh; 
+     box-sizing: border-box;
+     overflow-x: hidden;
+
+     
+ }
+
+ .about-title{ 
+  position: absolute; 
+  top: 40px; 
+  left: 700px; 
+  background-color:rgb(133, 202, 255); 
+  border-radius: 20px; 
+  padding: 12px 20px; 
+  color:#E4568B;
+  border: 5px dashed #E4568B; 
+  
+  } 
+  .page2{ 
+    font-size: 20px;
+    position: absolute; 
+    top: 200px; 
+    left: 600px; 
+  }
+  
+  
+ .rec1{ 
+  width: 1400px;
+  height: 620px;
+  background-color: lightblue; 
+  position: relative; 
+  top: 50px; 
+  left: 50px; 
+  border-radius: 
+  40px; border: 10px inset #E4568B; 
+}
+.about-img{ 
+  width: 400px; 
+  height: 400px; 
+  object-fit: cover; 
+  position: relative; 
+  top: 100px; 
+  left:100px; 
+  border-radius: 20px; 
+  border: 10px dotted #E4568B; 
+} 
+
+.star-img{
+ height:230px;
+ position: relative;
+ top: 200px;
+ left: 700px;
+
+}
+.proj { 
+  position: absolute; 
+  top: 1650px; 
+  left: 700px;
+  color:#E4568B;
+  border: 5px inset #E4568B;
+  border-radius: 20px; 
+  padding: 8px 20px; 
+}
+
+.project-list { 
+  display: grid;
+  grid-template-columns: repeat(3, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1300px;
+  margin-top: -300px;
+  margin-left: 100px;
+
+}
+
+.project-item{
+  background-color:bisque;   
+  border: 2px solid #E4568B;   
+  border-radius: 12px;
+  box-shadow: 7px 7px 10px #E4568B;
+  padding: 24px;
+  height: 200px;
+  text-align: center;
+  z-index: 50;          
+}
+
+.web{
+  height:200px;
+  width:370px;
+  margin-top:-70px;
+}
+
+ .item{ 
+  color:#E4568B;
+  border: 2px dashed #E4568B;
+  border-radius: 20px; 
+  padding: 8px 15px;
+  color: #E4568B;
+  position: relative;
+  top: -120px;
+  left: 450px;
+  white-space: nowrap;
+ }
+
+ .list{ 
+  color:#E4568B;
+  border: 2px dashed #E4568B;
+  border-radius: 20px; 
+  padding: 8px 30px;
+  width:280px;
+  color: #E4568B;
+  position: relative; 
+  top: -120px;
+  left: 0px;
+
+   display: flex;
+   white-space: nowrap;
+  }
+ .web2{
+   line-height: 1.5; 
+   color: #444; 
+   text-align: left;
+   position:relative;
+   top:-60px;
+  }
+   .future{
+  line-height: 1.5; 
+   color: #444; 
+   text-align: left;
+   position:relative;
+   top:30px;
+  }
+
+.proj-img{ 
+  background-image: url("../images/pink.jpg"); 
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center; 
+  width: 1400px; 
+  height:85vh;
+  position: relative; 
+  top: 50px; 
+  left:50px;
+  border-radius: 40px; 
+  border: 4px dashed #E4568B;
+  } 
+
+  .rec2{
+  width: 1400px;
+  height: 620px;
+  position: relative; 
+  top: 50px; 
+  left: 50px; 
+  border-radius: 40px; 
+  border: 10px dotted #E4568B;
+}
+   .rec3{
+  width: 1300px;
+  height: 500px;
+  background-color: #F29BB9;
+  position: relative; 
+  top: 50px; 
+  left: 50px; 
+  border-radius: 40px; 
+  border: 5px solid #E4568B;
+}
+
+  .con{
+     padding: 8px 20px; 
+    border-radius: 20px; 
+    width:150px;
+    text-align: center;
+    border: 3px solid #E4568B;
+    position: relative;
+    top:-430px;
+    left:570px;
+    color:beige
+  }
+
+   .num{
+    display: flex;
+  flex-direction: column;
+    position: relative;
+    top: -400px;
+    left: 370px;
+     background-color: bisque;
+     padding:  20px;
+     border-radius: 20px;
+     width: 550px;
+     text-align: center;
+     border: 2px dashed #000;
+   }
+
+  .social-icons{
+    font-size: 60px;
+    margin-left: 10px;
+    position: relative;
+    top:-350px;
+    left: 500px;
+  }
+ .fa-brands{
+  margin-right: 70px;
+  color:bisque;
+ }
+
+ .contact-img{
+  height: 450px;
+  position: relative;
+  left: 1000px;
+ }
+  
+ .mic2-img{
+   height: 350px;
+  position: relative;
+  top: 50px;
+  right: 300px;
+ }
+
+.home{
+  position: relative;
+}
+
+.about{
+  position: relative;
+}
+.projects{
+  position: relative;
+}
+.contact{
+  position: relative;
+}
